@@ -10,7 +10,10 @@ ansible prod -m ping -u username -k
 ````
 
 Create a user(very simple, may not create user home)
+
+```` shell
 ansible test -m ansible.builtin.user -a "name=apollo1 uid=1004 group=groupx"
+````
 
 Copy file to test
 ```` shell
