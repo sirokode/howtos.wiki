@@ -10,6 +10,7 @@ ansible prod -m ping -u username -k
 ````
 
 Create a user(very simple, may not create user home)
+To do this, python v3.6+ must be installed both on your Ansible controller host and the remote node machine
 
 ```` shell
 ansible test -m ansible.builtin.user -a "name=apollo1 uid=1004 group=groupx"
