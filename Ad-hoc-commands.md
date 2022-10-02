@@ -25,7 +25,8 @@ ansible test -m copy -a "src=/etc/ansible/hosts dest=/tmp/hosts"
 Reboot
 ````shell
 ansible test -a "/sbin/reboot"
-ansible test -a "/sbin/reboot" -f -u username --become
+ansible test -a "/sbin/reboot" -u username --become
+ansible test -a "/sbin/reboot" -f 10 -u username --become
 
 ````
 In the above can have optional become password
