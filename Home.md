@@ -20,7 +20,7 @@ Located at /etc/ansible/
 If do not want to use ssh keys:
 
 ```` shell
-[default]
+[defaults]
 
 host_key_checking = false
 ````
