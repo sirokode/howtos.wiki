@@ -15,6 +15,18 @@ To do this, python v3.6+ must be installed both on your Ansible controller host 
 ```` shell
 ansible test -m ansible.builtin.user -a "name=apollo1 uid=1004 group=groupx"
 ````
+Create a file,check if created
+````shell
+ansible all -a "touch /tmp/remotefile"
+ansible all -a "ls -l /tmp/"
+````
+
+check status
+`````shell
+ansible all -a "free -m"
+ansible all -a "df -h"
+ansible all -a "uptime"
+````
 
 Copy file to test
 ```` shell
