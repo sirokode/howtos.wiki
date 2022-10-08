@@ -1,0 +1,45 @@
+## Ansible playbook
+
+A yaml file with the modules of interest
+Consult docs.ansible.com for formatting of modules
+
+Example copy
+```` shell
+- name: Copy file with owner and permissions
+  ansible.builtin.copy:
+    src: /srv/myfiles/foo.conf
+    dest: /etc/foo.conf
+    owner: foo
+    group: foo
+    mode: '0644'
+`````
+
+Run as:
+```` shell
+ansible-playbook file.yaml
+````
+Gotchas
+* Indentation is important
+* Permissions ( if need be, become)
+
+Examples:
+```` shell
+- name: Copy file with owner and permissions
+  ansible.builtin.copy:
+    src: /srv/myfiles/foo.conf
+    dest: /root/foo.conf
+    owner: foo
+    group: foo
+    mode: '0644'
+````
+Versus
+```` shell
+- name: Copy file with owner and permissions
+  become
+  ansible.builtin.copy:
+    src: /srv/myfiles/foo.conf
+    dest: /root/foo.conf
+    owner: foo
+    group: foo
+    mode: '0644'
+````
