@@ -6,6 +6,9 @@ Consult [ansible docs](https://docs.ansible.com) for formatting of modules
 You need to be wary of the formatting!
 
 Example copy
+Defaults:
+* overwrites
+* backup param is no
 ```` shell
 - name: sample playbook
   hosts: test
@@ -37,10 +40,11 @@ Examples:
     group: foo
     mode: '0644'
 ````
-Versus
+Versus become
+NB: become is for remote, not local(controller). If need read privileges on src file, have task that grants read to others +or
 ```` shell
 - name: Copy file with owner and permissions
-  become
+  become : yes
   ansible.builtin.copy:
     src: /srv/myfiles/foo.conf
     dest: /root/foo.conf
