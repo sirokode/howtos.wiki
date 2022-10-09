@@ -1,7 +1,9 @@
 ## Ansible playbook
 
-A yaml file with the modules of interest
-Consult docs.ansible.com for formatting of modules
+An ansible playbook is a file( a yaml file)  with the modules of interest
+Consult [ansible docs](https://docs.ansible.com) for formatting of modules
+
+You need to be wary of the formating!
 
 Example copy
 ```` shell
