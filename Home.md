@@ -17,6 +17,8 @@ ansible --version
 Located at /etc/ansible/
 
 ### ansible config
+By default ansibkle will connect to the remote host usign ssh and ssh keys. To disable that an use a username and password instead, set the following in the ansible.cfg file or else where
+
 If do not want to use ssh keys:
 
 ```` shell
