@@ -31,3 +31,21 @@ resource "aws_instance" "test" {
   instance_type = "t2.micro"
 }
 ````
+## Provider config from env variables
+```` shell
+$ export AWS_ACCESS_KEY_ID="anaccesskey"
+$ export AWS_SECRET_ACCESS_KEY="asecretkey"
+$ export AWS_REGION="us-west-1"
+$ terraform plan
+````
+In this case, in tf file the provider section is empty, ie
+```` shell
+provider "aws" {}
+````
+There are multiple ways to config the provider, including
+* Shared credentials files
+* Shared configuration files
+* Container credentials
+* Instance profile credentials and region
+
+For more, see  [here](https://registry.terraform.io/providers/hashicorp/aws/latest/docs) 
