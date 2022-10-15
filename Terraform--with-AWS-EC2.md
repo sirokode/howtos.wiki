@@ -31,7 +31,8 @@ resource "aws_instance" "test" {
   instance_type = "t2.micro"
 }
 ````
-## Provider config from env variables (enter as is, ie no space before and after the = sign )
+## Provider config from env variables 
+NB: enter as is, ie no space before and after the = sign
 ```` shell
 $ export AWS_ACCESS_KEY_ID="an-access-key"
 $ export AWS_SECRET_ACCESS_KEY="a-secret-key"
