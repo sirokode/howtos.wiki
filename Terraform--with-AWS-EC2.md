@@ -63,9 +63,9 @@ resource "aws_instance" "test-instances" {
   user_data = <<-EOF
                 #! /bin/bash
                sudo apt-get update
-                sudo git clone https://github.com/sirokode/DevOpsClassCodes
-                sudo chmod -R 775 DevOpsClassCodes
-                sudo DevOpsClassCodes/src/test/resources/setup-user.sh
+                sudo git clone https://github.com/sirokode/classdemos
+                sudo chmod -R 775 classdemos
+                sudo classdemos/user.sh
         EOF
 
   tags = {
