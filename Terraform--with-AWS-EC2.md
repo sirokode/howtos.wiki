@@ -49,3 +49,28 @@ There are multiple ways to config the provider, including
 * Instance profile credentials and region
 
 For more, see  [here](https://registry.terraform.io/providers/hashicorp/aws/latest/docs) 
+
+## Multiple EC2s
+```` shell
+provider "aws" {}
+ 
+resource "aws_instance" "test-instances" {
+  ami  = "ami-0c4f7023847b90238"
+  count = "4"
+  instance_type = "t2.micro"
+  key_name = "exajample-ubuntu22keyPair"
+ 
+  user_data = <<-EOF
+                #! /bin/bash
+               sudo apt-get update
+                sudo git clone https://github.com/sirokode/DevOpsClassCodes
+                sudo chmod -R 775 DevOpsClassCodes
+                sudo DevOpsClassCodes/src/test/resources/setup-user.sh
+        EOF
+
+  tags = {
+    Name = "test${count.index + 1}"
+    training = "sirokode"
+  }
+}
+````
