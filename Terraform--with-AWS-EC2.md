@@ -44,7 +44,7 @@ In this case, in tf file the provider section is empty, ie
 ```` shell
 provider "aws" {}
 ````
-There are multiple ways to config the provider, including
+In addition to environmental variables, terraform provides  multiple other ways to config the AWS provider, including
 * Shared credentials files
 * Shared configuration files
 * Container credentials
