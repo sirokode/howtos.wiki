@@ -54,6 +54,20 @@ For more, see  [here](https://registry.terraform.io/providers/hashicorp/aws/late
 ## Multiple EC2s
 ```` shell
 provider "aws" {}
+
+resource "aws_instance" "aws-multi-instance" {
+  count         = 3
+  ami           = "ami-0c4f7023847b90238"
+  instance_type = "t2.micro"
+
+  tags = {
+   Name = "demoinstnce-${count.index}"
+  }
+}
+````
+## Multiple EC2s with code
+```` shell
+provider "aws" {}
  
 resource "aws_instance" "test-instances" {
   ami  = "ami-0c4f7023847b90238"
