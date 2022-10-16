@@ -31,13 +31,14 @@ resource "aws_instance" "test" {
   instance_type = "t2.micro"
 }
 ````
-## Provider config from env variables 
-NB: enter as is, ie no space before and after the = sign
+## Provider config from environmental variables 
+You can set the AWS provider configs as environmental variables with the OS as follows(e.g. Linux)
+
 ```` shell
-$ export AWS_ACCESS_KEY_ID="an-access-key"
-$ export AWS_SECRET_ACCESS_KEY="a-secret-key"
-$ export AWS_REGION="us-east-1"
-$ terraform plan
+export AWS_ACCESS_KEY_ID="an-access-key"
+export AWS_SECRET_ACCESS_KEY="a-secret-key"
+export AWS_REGION="us-east-1"
+terraform plan
 ````
 In this case, in tf file the provider section is empty, ie
 ```` shell
