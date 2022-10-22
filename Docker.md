@@ -39,4 +39,29 @@ docker rmi httpd
 docker run -d -P httpd
 docker ps -a
 ````
- 
+
+## Terminate a container
+```` shell
+docker ps -a 
+docker stop image-id
+
+#Remove or Forcefully remove container 
+
+docker rm container-id
+docker rm -f container-id
+#remove multiple containers
+#note below is backticks
+docker rm -f 'docker ps -aq'
+#Can also do
+sudo docker kill $(docker ps -q)
+````
+
+## Inspect the container
+```` shell
+docker ps -a
+docker inspect containier-id
+
+#view container logs
+
+docker logs -f container-id
+ ````
