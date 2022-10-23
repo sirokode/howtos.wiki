@@ -51,7 +51,7 @@ docker rm container-id
 docker rm -f container-id
 #remove multiple containers
 #note below is backticks
-docker rm -f 'docker ps -aq'
+docker rm -f `docker ps -aq`
 #Can also do
 sudo docker kill $(docker ps -q)
 ````
