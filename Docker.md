@@ -65,3 +65,12 @@ docker inspect containier-id
 
 docker logs -f container-id
  ````
+## Exec into container
+You may connect to the container and do bash stuff
+```` shell
+docker exec -it httpd bash
+You get into the containter and may execute bash commands
+Notte that the usual, such as vi, may not be there, so you may have to install
+To quit the container:
+hit control pq
+````
