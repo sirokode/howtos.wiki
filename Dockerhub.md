@@ -35,6 +35,7 @@ NB: Companies use Docker Trusted Registry (DTR) this are customized registry for
 * build, tag, push
 * deploy from repo
 
-
+```` shell
 #docker build -t app:v -f docker-file /location of files to depoy or copy/
-docker build -t sampleapp:1.0 -f dockerfile_sampleapp /home/ubuntu/sampleapp/DevOpsClas
+docker build -t sampleapp:1.0 -f dockerfile_sampleapp /home/ubuntu/sampleapp/DevOpsClassCodes/src/test/resources
+````
