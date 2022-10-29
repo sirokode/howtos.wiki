@@ -57,7 +57,7 @@ Many times, the application is located in some place, and you have a custom yaml
 
 ```` shell
 Step 1: locate stuff
-Clone https://github.com/sirokode/DevOpsClassCodes
+git clone https://github.com/sirokode/DevOpsClassCodes
 
 Step 2: Locate docker file
 The docker file, dockerfile_sampleapp is located in /images folder (update this if needed)
