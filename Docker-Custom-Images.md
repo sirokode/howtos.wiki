@@ -74,3 +74,7 @@ Step 5: run
 
 Step 6:  access the application
 ````
+My example: 
+```` shell
+docker build -t app3:1 -f dockerfile_sampleapp /home/ubuntu/doca2/DevOpsClassCodes/src/test/resources
+````
