@@ -19,8 +19,8 @@ What we are doing is:
 * replace default nginx webpage with custom content
 * start nginx
 * expose app on port 80
-````
-Here is the script( lines of shell code)
+
+Here is the script( lines of shell code):
 ```` shell
 FROM ubuntu:18.04
 RUN apt-get update
