@@ -1,14 +1,14 @@
-There are two steps to create a image
+There are two steps to create a image:
 
-author a Dockerfile
+* Author a Dockerfile
+* Build and Tag
 
-Build and Tag
-
-The Docker file
+## The Docker file
 
 ```` shell
 vi Dockerfile
 ````
+### Example 1
 Here is an example:
 Enter the following info in the file
 
@@ -48,4 +48,29 @@ docker build -t apollo:v1 .
 # Now check it and run it like any other images
 docker images
 docker run -d -P apollo:v1
+````
+## Build from a yaml file ( not a Dockerfile)
+Many times, the application is located in some place, and you have a custom yaml file with docker instructions. To buuld an image from that application, follow these steps
+* Locate the application folder
+* locate the yaml file
+* use the command docker build -t the-app:v1 -f the-dockerfile-yaml-file /location/where/application/is/located
+
+```` shell
+Step 1: locate stuff
+Clone https://github.com/sirokode/DevOpsClassCodes
+
+Step 2: Locate docker file
+The docker file, dockerfile_sampleapp is located in /images folder (update this if needed)
+
+Step 3: locate application
+cd  /home/ubuntu/doca/DevOpsClassCodes/src/test/resources/
+
+Step 4: build
+Go back to /image folder and run the build commands
+#docker build -t simplexapp:v1 -f dockerfile_sampleapp /root/DevOpsClassCodes/src/test/resources 
+
+Step 5: run
+#docker run -d -P sampleapp:v1
+
+Step 6:  access the application
 ````
