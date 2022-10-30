@@ -33,12 +33,6 @@ CMD /usr/sbin/nginx -g "daemon off;"
 EXPOSE 80
 ````
 
-Normally, when running the container, you want to map the container ports to host via -p switch
-
-This enables access to app from the host server. To run the image from Docker file:
-```` shell
-docker run -p 8180:8180 -p 8280:8280
-````
 ## Build and Tag image
 You normally want to build and tag( i.e. version) the image, especially when pushing it into a repository such as dockerhub
 ```` shell
