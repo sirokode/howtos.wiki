@@ -4,6 +4,7 @@ Locate the war
 ```` shell
 # clone or wget
 wget https://github.com/sirokode/classdemos/blob/main/sampleapp.war
+git clone https://github.com/sirokode/classdemos/
 ````
 
 ###  Dockerfile
