@@ -12,8 +12,8 @@ Write docker file
 FROM tomcat
 COPY ROOT.war /usr/local/tomcat/webapps/
 EXPOSE 8080
-ENTRYPOINT ["/opt/tomcat/bin/catalina.sh", "run"]
-#or ENTRYPOINT ["catalina.sh", "run"]
+ENTRYPOINT ["catalina.sh", "run"]
+#or 
 ````
 ### Build
 ```` shell
