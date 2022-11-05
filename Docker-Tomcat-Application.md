@@ -10,7 +10,7 @@ wget https://github.com/sirokode/classdemos/blob/main/sampleapp.war
 Write docker file
 ```` shell
 FROM tomcat
-COPY ROOT.war /usr/local/tomcat/webapps/
+COPY sampleapp.war /usr/local/tomcat/webapps/
 EXPOSE 8080
 ENTRYPOINT ["catalina.sh", "run"]
 #or 
