@@ -13,6 +13,7 @@ FROM tomcat
 COPY ROOT.war /usr/local/tomcat/webapps/
 EXPOSE 8080
 ENTRYPOINT ["/opt/tomcat/bin/catalina.sh", "run"]
+#or ENTRYPOINT ["catalina.sh", "run"]
 ````
 ### Build
 ```` shell
