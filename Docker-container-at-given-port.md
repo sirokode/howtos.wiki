@@ -13,4 +13,5 @@ docker run --name mynginx1 -p 80:80 -d ubuntu/apache2
 ````
 ### Manage webapp content
 Nginx (or other app) container has content and config, how update this?
-See latest for how to control content et=/usr/share/nginx/html,readonly 
+
+See latest for how to control content eg=/usr/share/nginx/html, readonly 
