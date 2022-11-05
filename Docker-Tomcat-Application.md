@@ -1,14 +1,21 @@
 ## Build tomcat app server based war file
 
+Locate the war
+```` shell
+# clone or wget
+wget https://github.com/sirokode/classdemos/blob/main/sampleapp.war
+````
+
 ###  Dockerfile
+Write docker file
 ```` shell
 FROM tomcat
 COPY ROOT.war /usr/local/tomcat/webapps/
-Build run
 ````
 ### Build
 ```` shell
 # assume war file in current directory
+
 docker build -t tomcatapp:1 .
 docker run -d --name mytomcatcontainer -p 8080:8080 tomcatapp:1
 
