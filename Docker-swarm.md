@@ -1,9 +1,11 @@
 ## Swarm
 Swarm enables orchestration on multiple nodes.
 
-You need a docker manager node and worker nodes. Any node can be a manager, but only one manager at a time.
+You need a docker manager node and worker nodes. 
 
-(But, a cluster can have 3-7 managers)
+Any node can be a manager, and a manager node can also be a worker node ( eg single node cluster, manager node  is also worker node).
+
+A cluster can have 3-7 managers
 
 Check if node is controller and has swarm running
 ```` sh
