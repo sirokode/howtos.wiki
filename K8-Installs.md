@@ -18,7 +18,7 @@ sudo curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-ke
 sudo apt-get update ; clear
 sudo apt-get install -y kubelet=1.23.6-00 kubeadm=1.23.6-00 kubectl=1.23.6-00
 ````
-## Add to docker daemon.js
+## Add to docker daemon.json
 create a file /etc/docker/daemon.json
 
 Add this command
