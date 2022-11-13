@@ -25,8 +25,10 @@ Create weave network on the control plane
 ```` sh
 kubectl apply -f https://github.com/weaveworks/weave/releases/download/v2.8.1/weave-daemonset-k8s.yaml
 ````
+Can only be one network per cluster
 
 ### On nodes to join network
+Use above info, has keys for joining the network
 
 Test that nodes joined
 ```` sh
