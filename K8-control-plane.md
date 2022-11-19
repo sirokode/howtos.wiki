@@ -23,6 +23,8 @@ Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
 
 ````
 
+### Network
+
 Create weave network on the control plane
 ```` sh
 kubectl apply -f https://github.com/weaveworks/weave/releases/download/v2.8.1/weave-daemonset-k8s.yaml
