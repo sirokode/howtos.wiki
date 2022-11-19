@@ -1,5 +1,7 @@
 ## Controller
 
+Decide on a node to be the K8 controller or control plane
+
 Create by
 ```` sh
 sudo kubeadm init --ignore-preflight-errors=all
