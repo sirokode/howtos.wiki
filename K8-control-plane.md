@@ -41,8 +41,8 @@ daemonset.apps/weave-net created
 ````
 Can only be one network per cluster
 
-### On nodes to join network
-Use above info, has keys for joining the network
+### On nodes, join network
+Use above joining info (has keys) for joining the network/cluster
 
 Test that nodes joined
 ```` sh
