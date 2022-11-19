@@ -7,7 +7,7 @@ Create by
 sudo kubeadm init --ignore-preflight-errors=all
 ````
 
-Note the info for nodes to join the network
+Make note of the info required by nodes to join the network
 ```` sh
 mkdir -p $HOME/.kube
   sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
