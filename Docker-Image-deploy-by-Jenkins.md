@@ -10,8 +10,10 @@ wget https://raw.githubusercontent.com/sirokode/classdemos/main/user.sh
 chmod +x user.sh
 ./user.sh
 ````
-Create deploy
-Author ansible playbook in /opt/docker/qa.yaml
+### Config ansible
+Update /etc/ansible/ansible.cfg and /etc/ansible/hosts to point to the docker VM
+
+Create deploy ansible playbook in /opt/docker/qa.yaml
 ```` sh
 - hosts: qa
   become:yes
