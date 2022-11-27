@@ -13,7 +13,7 @@ chmod +x user.sh
 Create deploy
 Author ansible playbook in /opt/docker/qa.yaml
 ```` sh
-- hosts:ga
+- hosts: qa
   become:yes
   tasks:
    - name: desc of service
