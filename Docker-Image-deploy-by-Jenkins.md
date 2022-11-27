@@ -24,5 +24,6 @@ Create deploy ansible playbook in /opt/docker/qa.yaml
 
 ### Jenkins
 * Identify the job to initiate the deploy job 
-* Create a deploy job that activates ansible
+* Create a deploy job that activates ansible playbook, enter playbook location ( eg /opt/deploy/qa.yaml) and save
 (Need to add ansible plugin to Jenkins)
+
