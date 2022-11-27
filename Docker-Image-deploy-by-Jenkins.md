@@ -10,7 +10,8 @@ wget https://raw.githubusercontent.com/sirokode/classdemos/main/user.sh
 chmod +x user.sh
 ./user.sh
 ````
-Author ansible playbook
+Create deploy
+Author ansible playbook in /opt/docker/qa.yaml
 ```` sh
 - hosts:ga
   become:yes
