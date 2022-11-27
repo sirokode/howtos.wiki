@@ -15,4 +15,7 @@ Author ansible playbook in /opt/docker/qa.yaml
 ```` sh
 - hosts:ga
   become:yes
+  tasks:
+   - name: desc of service
+     shell: docker service create --name jsrvc -p 2022:8080 mcowiti/sample3:14  
 ````
