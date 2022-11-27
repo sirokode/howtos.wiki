@@ -21,3 +21,8 @@ Create deploy ansible playbook in /opt/docker/qa.yaml
    - name: desc of service
      shell: docker service create --name jsrvc -p 2022:8080 mcowiti/sample3:14  
 ````
+
+Jenkins
+Identify the job to initiate the deploy job 
+Create a deploy job that activates ansible
+(Need to add ansible plugin to Jenkins)
