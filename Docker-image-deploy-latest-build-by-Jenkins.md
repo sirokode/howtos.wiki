@@ -9,7 +9,7 @@ This version will be provided by Jenkins. The placeholder in the yaml is {{ver}}
   become:yes
   tasks:
    - name: desc of service
-     shell: docker service create --name jsrvc -p 2022:8080 mcowiti/sample3:{{ver}}  
+     shell: docker service create --name jsrvc2 -p 2022:8080 mcowiti/sample3:{{ver}}  
 ````
 
 ## Jenkins job
